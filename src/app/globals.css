@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.vehicle-car-icon {
+  transition: transform 0.3s ease-in-out;
+  border: none;
+  background: transparent;
+}
